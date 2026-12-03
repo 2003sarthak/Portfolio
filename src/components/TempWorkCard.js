@@ -1,20 +1,8 @@
-import "./TempWorkCard.css"
-import React from 'react'
-import { FaExternalLinkAlt } from "react-icons/fa";
-import { NavLink } from "react-router-dom";
-const TempWorkCard = (props) => {
-  return (
-    <div className="My-work">
-        <img src={props.imgSrc} alt="Projects" />
-        <div className="layer">
-            <h3><u>{props.title}</u></h3>
-            <p>{props.text}</p>
-            <NavLink to={props.view} target="_blank">
-                <FaExternalLinkAlt size={25} className="link"/>
-            </NavLink>
-        </div>
-    </div>
-  )
-}
-
-export default TempWorkCard
+import './TempWorkCard.css';
+import React from 'react';
+import { FaArrowUpRightFromSquare } from 'react-icons/fa6';
+const TempWorkCard = ({imgSrc,title,text,view}) => <article className="My-work">
+  <a className="project-image" href={view} target="_blank" rel="noreferrer" aria-label={'Open '+title}><img src={imgSrc} alt={'Preview of '+title} loading="lazy"/><span><FaArrowUpRightFromSquare/></span></a>
+  <div className="project-card-body"><div className="project-kicker">PERSONAL PROJECT</div><h3>{title}</h3><p>{text}</p><a className="project-link" href={view} target="_blank" rel="noreferrer">View project <FaArrowUpRightFromSquare/></a></div>
+</article>;
+export default TempWorkCard;

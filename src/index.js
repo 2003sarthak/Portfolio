@@ -5,6 +5,7 @@ import Home from './routes/Home'
 import Project from './routes/Project'
 import About from './routes/About'
 import Contact from './routes/Contact'
+import './portfolio-theme.css';
 import { Route, RouterProvider, createBrowserRouter, createRoutesFromElements } from 'react-router-dom'
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
